@@ -1,77 +1,37 @@
-<h1 align="center">TUSHAR BANGA</h1>
-<h3 align="center">AI/ML Engineer • Computer Vision • Generative AI • Full-Stack AI Systems<h3>
-<h3 align="center">Building production-ready AI applications using Machine Learning, Computer Vision, NLP, and Large Language Models.<h3>
-<h2>About Me</h2>
-<p>Computer Engineering student at J.C. Bose University of Science & Technology, YMCA, passionate about Artificial Intelligence, Machine Learning, Computer Vision, and Generative AI.</p>
-<p>I enjoy building end-to-end AI systems that combine machine learning models, computer vision pipelines, large language models, and modern web technologies. My work focuses on solving real-world problems through intelligent, scalable, and user-centric AI solutions.</p>
-<h2>Technical Skills</h2>
-<h3>Programming Languages</h3>
-Python • C++ • C • JavaScript • SQL
-<h3>AI & Machine Learning</h3>
-Machine Learning • Deep Learning • Computer Vision • Natural Language Processing • Generative AI • Large Language Models • Feature Engineering • Ensemble Learning
-<h3>Frameworks & Libraries</h3>
-Scikit-learn • OpenCV • YOLOv8 • Pandas • NumPy • Flask • FastAPI • React.js
-<h3>Generative AI</h3>
-LLaMA 3 • Prompt Engineering • Conversational AI • Groq API • LLM Integration
-<h3>Cloud & Tools</h3>
-Git • GitHub • Docker • Firebase • AWS • Vercel • Render • GitHub Actions
-<h3>Core Computer Science</h3>
-Data Structures & Algorithms • Object-Oriented Programming • DBMS • Operating Systems • Computer Networks
-<h2>Featured Projects</h2>
-<h3>AutiScan — AI-Powered ASD Detection & Therapy Platform</h3>
+# Hi, I’m Tushar Banga 👋
 
-* Developed a real-time behavioral analysis pipeline using YOLOv8 and Computer Vision.
-* Integrated LLaMA 3 through Groq API for conversational AI assistance.
-* Built a full-stack platform using Flask, React.js, and REST APIs.
-* Combined video analysis, NLP, and behavioral insights into a unified AI system.
-<h3>Fake Job Detection System</h3>
+**Full-stack engineering · Applied AI · Computer vision**  
+[Portfolio](https://tusharbanga.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/tushar-banga-175192236/) · [Email](mailto:tusharbanga2405@gmail.com)
 
-* Built an NLP-based fraud detection system for identifying fake job postings.
-* Applied TF-IDF vectorization and ensemble learning techniques.
-* Engineered fraud-detection features using textual and metadata analysis.
-* Deployed a web-based platform for real-time prediction and classification.
-<h3>NavAssist — Smart Navigation Assistant for Visually Impaired Users</h3>
+I build web apps and browser extensions that help people make sense of messy data, from scanned records to job listings. I’m studying Computer Engineering at J.C. Bose University of Science and Technology, YMCA in Faridabad, India, graduating in 2027.
 
-* Developed a speech-to-intent machine learning pipeline.
-* Implemented voice-driven navigation and accessibility workflows.
-* Integrated Firebase authentication and cloud-based data storage.
-* Designed an assistive platform focused on real-world usability.
-<h3>Mystery Maze</h3>
+**Open to remote software engineering and AI/ML internships.**
 
-* Developed an interactive fantasy adventure and puzzle-solving platform.
-* Implemented dynamic game progression, quests, and riddles.
-* Integrated Firebase authentication and leaderboard functionality.
-* Built a responsive and engaging browser-based gaming experience.
-<h2>Leadership</h2>
-<h3>Senior Coordinator — University Computer Centre & Digital Affairs</h3>
-<p>J.C. Bose University of Science & Technology, YMCA</p>
+## Featured project · JobLens AI
 
-* Supporting digital infrastructure initiatives and technical operations.
-* Coordinating technology-focused projects and student engagement activities.
-<h3>Member - Youth Red Cross</h3>
+[Try JobLens](https://fake-job.vercel.app/) · [Source code](https://github.com/tusharbanga/JobLens) · [Matching tests](https://github.com/tusharbanga/JobLens/blob/HEAD/backend/tests/test_matching.py)
 
-* Contributed to community outreach, awareness campaigns, and volunteer activities.
-<h3>Class Representative</h3>
+Highlight a job description in Chrome to review possible scam signals and see which skills your résumé covers. The React panel shows the evidence behind the assessment and lets you expand the matched and missing skills.
 
-* Representing academic concerns and facilitating communication between students and faculty.
-<h2>Education</h2>
-<h3>Bachelor of Technology (B.Tech) — Computer Engineering</h3>
-<p>J.C. Bose University of Science & Technology, YMCA</p>
-<p>2023 – 2027</p>
-<p>CGPA: 8.82 / 10.0</p>
-<h2>Relevant Coursework:</h2>
-Data Structures & Algorithms • Machine Learning • Intelligent Systems • Computer Vision • Data Mining • Computer Networks • Soft Computing
-<h2>Current Focus</h2>
+One design choice I made was to separate **skill extraction** from **scoring**. Groq extracts requirements, then Python normalizes and deduplicates them. If the model returns an empty list, the matcher looks for known terms in the posting. You can [run the matcher](https://github.com/tusharbanga/JobLens/blob/HEAD/backend/app/services/matching.py) without an API key.
 
-* Computer Vision
-* Generative AI
-* Large Language Models
-* Healthcare AI
-* Accessibility Technologies
-* Full-Stack AI Systems
-* Production Machine Learning
-<h2>Connect</h2>
+I also built the FastAPI routes for authenticated scans and credit tracking. A conditional MongoDB update prevents two concurrent requests from spending the same final credit.
 
-* Email: tusharbanga2405@gmail.com
-* LinkedIn: linkedin.com/in/tushar-banga-175192236 
-* GitHub: github.com/tusharbanga
+## More projects
+
+| Project | What I built |
+| --- | --- |
+| [IPO Sense AI](https://github.com/tusharbanga/IPO-Sense-AI) · [Demo](https://ipo-sense-ai-u8nl.onrender.com) | A TypeScript dashboard that brings IPO filings, market data, news, and portfolio charts together. Express handles data ingestion and Recharts powers the visualizations. |
+| [AutiScan](https://github.com/tusharbanga/AutiScan) · [Demo](http://autiscan-8aq2.onrender.com/) | A computer vision prototype that uses YOLOv8, OpenCV, and facial landmarks for real-time behavioral analysis, with Flask and React for the application. |
+
+## Experience
+
+- **VaultStack AI · Vision AI Intern** — Built an OCR pipeline for government records across 12 Indian languages. I preprocessed degraded scans with OpenCV and fine-tuned recognition models on annotated data.
+- **Ideal Medical Solutions · Full Stack Development Intern** — Built GST invoicing, transaction tracking, and financial reporting features with Firestore synchronization.
+- **University Computer Centre & Digital Affairs · Senior Coordinator** — Coordinate software deployments and technical operations for student-facing university services.
+
+## Tools I use
+
+**Languages** · Python, C++, TypeScript, JavaScript, SQL  
+**Web and data** · React, Node.js, Express, FastAPI, Flask, MongoDB, Firestore, MySQL  
+**Machine learning** · OpenCV, YOLOv8, scikit-learn, Groq API
