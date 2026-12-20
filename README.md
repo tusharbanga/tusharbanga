@@ -1,37 +1,37 @@
-# Hi, I’m Tushar Banga 👋
+<h1 align="center">Tushar Banga</h1>
+<p align="center"><strong>Full-stack engineering & applied AI</strong></p>
+<p align="center"><a href="https://tusharbanga.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-076B68?style=for-the-badge"></a> <a href="https://www.linkedin.com/in/tushar-banga-175192236/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-076B68?style=for-the-badge"></a> <a href="mailto:tusharbanga2405@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-076B68?style=for-the-badge"></a></p>
+<p align="center">B.Tech. Computer Engineering · Class of 2027 · CGPA 8.797/10<br>J.C. Bose University of Science and Technology, YMCA · Faridabad, India</p>
 
-**Full-stack engineering · Applied AI · Computer vision**  
-[Portfolio](https://tusharbanga.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/tushar-banga-175192236/) · [Email](mailto:tusharbanga2405@gmail.com)
+I build browser tools and web apps with React, TypeScript and Python. The part I enjoy most is deciding what the user should see when an API returns incomplete data.
 
-I build web apps and browser extensions that help people make sense of messy data, from scanned records to job listings. I’m studying Computer Engineering at J.C. Bose University of Science and Technology, YMCA in Faridabad, India, graduating in 2027.
+## JobLens AI · A job search assistant for Chrome
 
-**Open to remote software engineering and AI/ML internships.**
+[Explore the extension](https://github.com/tusharbanga/JobLens) · [Read the matching logic](https://github.com/tusharbanga/JobLens/blob/HEAD/backend/app/services/matching.py) · [See the tests](https://github.com/tusharbanga/JobLens/blob/HEAD/backend/tests/test_matching.py)
 
-## Featured project · JobLens AI
+Select a job description in Chrome and JobLens flags possible scam signals, compares the role with your résumé and shows which skills match or are missing.
 
-[Try JobLens](https://fake-job.vercel.app/) · [Source code](https://github.com/tusharbanga/JobLens) · [Matching tests](https://github.com/tusharbanga/JobLens/blob/HEAD/backend/tests/test_matching.py)
+**What happens when the model finds no skills?** An empty extraction could look like a zero match. I separated extraction from scoring so the FastAPI backend can look for known skills in the original posting, remove duplicates and calculate the score. The React panel shows the two skill lists behind that number.
 
-Highlight a job description in Chrome to review possible scam signals and see which skills your résumé covers. The React panel shows the evidence behind the assessment and lets you expand the matched and missing skills.
-
-One design choice I made was to separate **skill extraction** from **scoring**. Groq extracts requirements, then Python normalizes and deduplicates them. If the model returns an empty list, the matcher looks for known terms in the posting. You can [run the matcher](https://github.com/tusharbanga/JobLens/blob/HEAD/backend/app/services/matching.py) without an API key.
-
-I also built the FastAPI routes for authenticated scans and credit tracking. A conditional MongoDB update prevents two concurrent requests from spending the same final credit.
+I also used a conditional MongoDB update for scan credits. If two requests arrive when a user has one credit left, only one can spend it.
 
 ## More projects
 
-| Project | What I built |
+| Project | Engineering work |
 | --- | --- |
-| [IPO Sense AI](https://github.com/tusharbanga/IPO-Sense-AI) · [Demo](https://ipo-sense-ai-u8nl.onrender.com) | A TypeScript dashboard that brings IPO filings, market data, news, and portfolio charts together. Express handles data ingestion and Recharts powers the visualizations. |
-| [AutiScan](https://github.com/tusharbanga/AutiScan) · [Demo](http://autiscan-8aq2.onrender.com/) | A computer vision prototype that uses YOLOv8, OpenCV, and facial landmarks for real-time behavioral analysis, with Flask and React for the application. |
+| [IPO Sense AI](https://github.com/tusharbanga/IPO-Sense-AI) · [Demo](https://ipo-sense-ai-u8nl.onrender.com) | Built Express endpoints for IPO filings and market data, then paired AI summaries with interactive Recharts views in React. |
+| [AutiScan](https://github.com/tusharbanga/AutiScan) · [Demo](http://autiscan-8aq2.onrender.com/) | Connected YOLOv8 and OpenCV video processing to a Flask API and React interface for reviewing behavioral observations. |
 
 ## Experience
 
-- **VaultStack AI · Vision AI Intern** — Built an OCR pipeline for government records across 12 Indian languages. I preprocessed degraded scans with OpenCV and fine-tuned recognition models on annotated data.
-- **Ideal Medical Solutions · Full Stack Development Intern** — Built GST invoicing, transaction tracking, and financial reporting features with Firestore synchronization.
-- **University Computer Centre & Digital Affairs · Senior Coordinator** — Coordinate software deployments and technical operations for student-facing university services.
+**Vision AI Intern · VaultStack AI** &nbsp; July – August 2026  
+I built an OCR pipeline for government records across **12 Indian languages**. I used OpenCV to clean degraded scans and fine-tuned recognition models on annotated examples.
 
-## Tools I use
+**Full Stack Development Intern · Ideal Medical Solutions** &nbsp; January – February 2025  
+I built GST invoicing, transaction tracking and reporting features for a billing system, with Firestore keeping records in sync.
 
-**Languages** · Python, C++, TypeScript, JavaScript, SQL  
-**Web and data** · React, Node.js, Express, FastAPI, Flask, MongoDB, Firestore, MySQL  
-**Machine learning** · OpenCV, YOLOv8, scikit-learn, Groq API
+## Beyond projects
+
+As **Senior Coordinator** at the University Computer Centre & Digital Affairs, I coordinate software deployments and technical operations for student services. I also volunteered with Youth Red Cross on health awareness and blood donation drives.
+
+**Open to remote software engineering and applied AI internships.** [Get in touch](mailto:tusharbanga2405@gmail.com)
